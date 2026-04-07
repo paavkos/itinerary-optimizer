@@ -1,2 +1,2 @@
 # itinerary-optimizer
-OSM-based project for routing 
+OSM-based project for itinerary planning.
